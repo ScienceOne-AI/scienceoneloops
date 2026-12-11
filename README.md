@@ -1,6 +1,5 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/scienceoneloops-dark.svg">
     <img src="assets/scienceoneloops-light.svg" alt="ScienceOneLoops" width="480">
   </picture>
 </p>
